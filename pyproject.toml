@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vibe-cloud"
+version = "0.1.0"
+description = "CLI for Mistral Vibe Code Web cloud sessions: list projects, start sessions, watch for results"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+vibe-cloud = "vibe_cloud.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["vibe_cloud*"]
